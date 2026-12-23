@@ -1,0 +1,7 @@
+{
+  "center_freq_hz": 101000000.0,
+  "sample_rate_hz": 2400000.0,
+  "gain_db": null,
+  "format": "cu8",
+  "simulated": true
+}
